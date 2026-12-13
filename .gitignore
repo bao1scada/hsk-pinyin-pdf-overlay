@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+out/
+work/
+work_4b/
+*.pdf
+*.png
+*.jpg
+*.jpeg
+.env
